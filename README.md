@@ -9,6 +9,7 @@
 <a href='https://huggingface.co/papers/2606.06066'><img src='https://img.shields.io/badge/%F0%9F%A4%97-Paper%20Page-yellow'></a>
 <a href='https://huggingface.co/datasets/maryanlup/CRAFT-TIDE'><img src='https://img.shields.io/badge/%F0%9F%A4%97-Benchmark-yellow'></a>
 ![GitHub stars](https://img.shields.io/github/stars/marianlupascu/fontfusion-benchmarks?style=social)
+<img src="https://hits.sh/github.com/marianlupascu/fontfusion-benchmarks.svg?label=visitors&color=527f8d" alt="Visitors">
 
 **Official benchmark release for FontFusion (ICANN 2026)**
 
